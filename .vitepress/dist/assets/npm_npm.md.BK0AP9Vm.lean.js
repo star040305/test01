@@ -1,0 +1,1 @@
+import{_ as i,c as a,o as t,af as n}from"./chunks/framework.CL_d7TA4.js";const c=JSON.parse('{"title":"npm 入门教程","description":"","frontmatter":{},"headers":[],"relativePath":"npm/npm.md","filePath":"npm/npm.md"}'),h={name:"npm/npm.md"};function l(e,s,p,k,d,r){return t(),a("div",null,s[0]||(s[0]=[n("",34)]))}const o=i(h,[["render",l]]);export{c as __pageData,o as default};
